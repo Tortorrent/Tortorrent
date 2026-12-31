@@ -9,7 +9,7 @@ Former Search & Ranking Engineer at Google (2020-2023) | M.Sc. Information Techn
 
 ### About
 
-I build reliable web applications, structured backend systems, and clean user interfaces. My background spans three years in Search & Ranking at Google, graduate studies in Information Technology at ETH Zurich, and hands-on product delivery across financial platforms, search tools, and fullstack web software.
+I build reliable web applications, structured backend systems, and clean user interfaces. My background spans three years in Search & Ranking at Google, graduate studies in Information Technology at ETH Zurich, and hands-on product delivery across financial platforms, search tools, marketplaces, and fullstack web software.
 
 ---
 
@@ -18,7 +18,9 @@ I build reliable web applications, structured backend systems, and clean user in
 | Project | Overview | Links |
 |---|---|---|
 | **Selas Bank** | Fullstack digital banking platform with USD accounts, instant transfers, and digital dollar wallets built with Python, Django, and PostgreSQL. | [Live App](https://selas-bank.vercel.app/) |
+| **LedgerSight AI** | Open-source SME financial intelligence platform with an interactive What-If margin simulator and privacy-first AI advisor. | [Repository](https://github.com/Tortorrent/ledgersight-ai) |
 | **Indexa** | Queryable keyword search and relevance/recency ranking portal built with Django, SQLite, and an asynchronous frontend. | [Repository](https://github.com/Tortorrent/search-portal) |
+| **Puddle** | Open-source curated Django online marketplace evolved from CodeWithStein's foundation with role-aware admin controls, multi-criteria filtering, direct messaging, and Light/Dark theming. | [Repository](https://github.com/Tortorrent/puddle) \| [Details](https://silas-ogbenjuwa.vercel.app/projects/puddle/) |
 | **Personal Portfolio** | Swiss editorial portfolio featuring system-aware light and dark themes, structured profile data, and interactive project case notes. | [Live Site](https://silas-ogbenjuwa.vercel.app/) |
 
 ---
