@@ -1,6 +1,6 @@
 # Silas Ogbenjuwa
 
-**Fullstack Developer, Backend Engineer & IT Professional**
+**Software Engineer, AI & Search Evaluation Specialist, Data Analyst & IT Professional**
 Former Search & Ranking Engineer at Google (2020-2023) | M.Sc. Information Technology, ETH Zurich
 
 [**Portfolio Website**](https://silas-ogbenjuwa.vercel.app/) | [**Live Selas Bank**](https://selas-bank.vercel.app/) | [**FAQs**](https://silas-ogbenjuwa.vercel.app/faqs/) | [**Email**](mailto:Silasogb@gmail.com)
@@ -9,7 +9,9 @@ Former Search & Ranking Engineer at Google (2020-2023) | M.Sc. Information Techn
 
 ### About
 
-I build reliable web applications, structured backend systems, and clean user interfaces. My background spans three years in Search & Ranking at Google, graduate studies in Information Technology at ETH Zurich, and hands-on product delivery across financial platforms, search tools, marketplaces, and fullstack web software.
+I work across software engineering, AI and search evaluation, data analysis, and technical project delivery. My background spans three years in Search & Ranking at Google, graduate studies in Information Technology at ETH Zurich, and hands-on product delivery across financial platforms, AI tools, search portals, and curated marketplaces.
+
+Open to remote roles worldwide across Software Engineering, AI/ML & Search Evaluation, Data Analysis, and Technical Project Management.
 
 ---
 
@@ -25,12 +27,12 @@ I build reliable web applications, structured backend systems, and clean user in
 
 ---
 
-### Core Stack
+### Core Stack & Focus
 
-- **Languages:** Python, JavaScript, Java, SQL, HTML5, CSS3
+- **Languages:** Python, SQL, JavaScript, Java, HTML5, CSS3
 - **Frameworks & Backend:** Django, Node.js, REST APIs, JavaFX
-- **Data & Cloud:** PostgreSQL, MySQL, MongoDB, SQLite, AWS, Vercel
-- **Focus Areas:** Search & Ranking, Information Retrieval, Application Security, Clean UI Systems
+- **Data, AI & Cloud:** PostgreSQL, MySQL, MongoDB, SQLite, Data Analysis, AI/ML Evaluation, AWS, Vercel
+- **Focus Areas:** Search & Ranking Evaluation, Fullstack & Backend Engineering, Technical Project Management, Application Security
 
 ---
 
