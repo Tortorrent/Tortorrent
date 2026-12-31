@@ -19,8 +19,8 @@ I build reliable web applications, structured backend systems, and clean user in
 |---|---|---|
 | **Selas Bank** | Fullstack digital banking platform with USD accounts, instant transfers, and digital dollar wallets built with Python, Django, and PostgreSQL. | [Live App](https://selas-bank.vercel.app/) |
 | **LedgerSight AI** | Open-source SME financial intelligence platform with an interactive What-If margin simulator and privacy-first AI advisor. | [Repository](https://github.com/Tortorrent/ledgersight-ai) |
+| **Puddle** | Curated open-source Django online marketplace evolved from Stein Ove Helset's CodeWithStein foundation with exact decimal pricing, distinct Administrator and Member dashboards, multi-criteria filtering, direct messaging with unread tracking, and Light/Dark theming. | [Repository](https://github.com/Tortorrent/puddle) \| [Details](https://silas-ogbenjuwa.vercel.app/projects/puddle/) |
 | **Indexa** | Queryable keyword search and relevance/recency ranking portal built with Django, SQLite, and an asynchronous frontend. | [Repository](https://github.com/Tortorrent/search-portal) |
-| **Puddle** | Open-source curated Django online marketplace evolved from CodeWithStein's foundation with role-aware admin controls, multi-criteria filtering, direct messaging, and Light/Dark theming. | [Repository](https://github.com/Tortorrent/puddle) \| [Details](https://silas-ogbenjuwa.vercel.app/projects/puddle/) |
 | **Personal Portfolio** | Swiss editorial portfolio featuring system-aware light and dark themes, structured profile data, and interactive project case notes. | [Live Site](https://silas-ogbenjuwa.vercel.app/) |
 
 ---
