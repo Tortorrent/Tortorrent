@@ -23,6 +23,7 @@ Open to remote roles worldwide across Software Engineering, AI/ML & Search Evalu
 | **LedgerSight AI** | Open-source SME financial intelligence platform with an interactive What-If margin simulator and privacy-first AI advisor. | [Repository](https://github.com/Tortorrent/ledgersight-ai) |
 | **Puddle** | Curated open-source Django online marketplace evolved from Stein Ove Helset's CodeWithStein foundation with exact decimal pricing, distinct Administrator and Member dashboards, multi-criteria filtering, direct messaging with unread tracking, and Light/Dark theming. | [Repository](https://github.com/Tortorrent/puddle) \| [Details](https://silas-ogbenjuwa.vercel.app/projects/puddle/) |
 | **Indexa** | Queryable keyword search and relevance/recency ranking portal built with Django, SQLite, and an asynchronous frontend. | [Repository](https://github.com/Tortorrent/search-portal) |
+| **Student Management System** | Zero-dependency Java 17+ academic records console app with layered OOP architecture, attendance tracking, automatic grade averages, atomic CSV persistence, and 21 automated tests. | [Repository](https://github.com/Tortorrent/student-management-system) \| [Details](https://silas-ogbenjuwa.vercel.app/projects/student-management-system/) |
 | **Personal Portfolio** | Swiss editorial portfolio featuring system-aware light and dark themes, structured profile data, and interactive project case notes. | [Live Site](https://silas-ogbenjuwa.vercel.app/) |
 
 ---
